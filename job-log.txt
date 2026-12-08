@@ -1,24 +1,24 @@
-JOB PUGETIDE   2026-12-07 08:29:53 UTC
+JOB PUGETIDE   2026-12-08 02:15:58 UTC
 HOST           Linux x86_64 · GNU Fortran (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0 · Python 3.12.3
-RUN            GitHub Actions run 169 (schedule)
+RUN            GitHub Actions run 170 (schedule)
 
-STEP FETCH      RC=0000    1.78s  timeout 900 python3 -u fetch_tides.py
-    PUGET-TIDES FETCH  2026-12-07 08:29 UTC  (Pacific date 2026-12-07)
-      9443090  Neah Bay        7200 water levels, latest 2026-12-07 08:24
-      9444090  Port Angeles    7200 water levels, latest 2026-12-07 08:24
-      9449880  Friday Harbor   7200 water levels, latest 2026-12-07 08:24
-      9449424  Cherry Point    7200 water levels, latest 2026-12-07 08:24
-      9444900  Port Townsend   7200 water levels, latest 2026-12-07 08:24
-      9445958  Bremerton       7200 water levels, latest 2026-12-07 08:24
-      9447130  Seattle         7200 water levels, latest 2026-12-07 08:24
-      9446484  Tacoma          7200 water levels, latest 2026-12-07 08:24
+STEP FETCH      RC=0000    1.79s  timeout 900 python3 -u fetch_tides.py
+    PUGET-TIDES FETCH  2026-12-08 02:15 UTC  (Pacific date 2026-12-07)
+      9443090  Neah Bay        7199 water levels, latest 2026-12-08 02:06
+      9444090  Port Angeles    7199 water levels, latest 2026-12-08 02:06
+      9449880  Friday Harbor   7199 water levels, latest 2026-12-08 02:06
+      9449424  Cherry Point    7199 water levels, latest 2026-12-08 02:06
+      9444900  Port Townsend   7199 water levels, latest 2026-12-08 02:06
+      9445958  Bremerton       7199 water levels, latest 2026-12-08 02:06
+      9447130  Seattle         7199 water levels, latest 2026-12-08 02:06
+      9446484  Tacoma          7199 water levels, latest 2026-12-08 02:06
 
-STEP COMPILE    RC=0000    2.74s  gfortran -O2 -o puget-tides TIDE_PHYS.f90 PUGET-TIDES.f90
+STEP COMPILE    RC=0000    3.62s  gfortran -O2 -o puget-tides TIDE_PHYS.f90 PUGET-TIDES.f90
 
 STEP NORMALS    skipped: normals.csv is current (see normals-log.txt)
 
-STEP PUGETIDE   RC=0004    2.31s  timeout 300 ./puget-tides
-    TIDE000I PUGET-TIDES V1.0 STARTED 2026-12-07 08:29
+STEP PUGETIDE   RC=0004    2.33s  timeout 300 ./puget-tides
+    TIDE000I PUGET-TIDES V1.0 STARTED 2026-12-08 02:15
     TIDE001I STATIONS ...................   8
     TIDE002I WITH WATER LEVELS ...........   8
     TIDE003I CURRENT (UNDER 3 HOURS OLD) .   8
@@ -26,8 +26,9 @@ STEP PUGETIDE   RC=0004    2.31s  timeout 300 ./puget-tides
     TIDE006I REPORT WRITTEN: puget-tides-report.txt
     TIDE007I RESULTS WRITTEN: now.csv series.csv hilo.csv kingtides.csv minustides.csv travel.csv trend.csv annual.csv summary.csv
     TIDE018I Bremerton: NO 1991-2020 RECORD, NO NORMALS
-    TIDE020W Port Townsend: FORTRAN AND NOAA DIFFER: 27 OF 31 MATCHED, MAX  0.6 MIN, 0.007 FT
+    TIDE021W Friday Harbor: 1 HIGHS OR LOWS NOAA DOES NOT LIST
+    TIDE020W Port Townsend: FORTRAN AND NOAA DIFFER: 27 OF 33 MATCHED, MAX  0.6 MIN, 0.007 FT
     TIDE019I Bremerton: 70 MONTHLY MEANS, TOO FEW FOR A TREND
     TIDE999I PUGET-TIDES V1.0 ENDED  RC= 4
 
-JOB PUGETIDE   ENDED  MAXCC=0004  6.8s
+JOB PUGETIDE   ENDED  MAXCC=0004  7.7s
