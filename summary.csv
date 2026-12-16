@@ -1,25 +1,25 @@
 key,value
 version,PUGET-TIDES V1.0
-run_utc,2026-12-15 14:06
-pacific_date,2026-12-15
-return_code,4
+run_utc,2026-12-16 08:40
+pacific_date,2026-12-16
+return_code,0
 stations,8
 stations_current,8
 stations_with_normals,7
-verify_events,239 of 241
+verify_events,244 of 244
 verify_extra_events,0
 verify_max_minutes,1.4
 verify_max_ft,0.009
-seattle_latest_utc,2026-12-15T14:00Z
-seattle_level_ft,8.13
-seattle_tide_ft,7.04
-seattle_surge_ft,1.09
-seattle_surge24_ft,0.59
-seattle_surge24_vs_normal,ABOVE
-seattle_next_high_utc,2026-12-15T17:33Z
-seattle_next_high_ft,11.95
-seattle_next_low_utc,2026-12-16T00:07Z
-seattle_next_low_ft,5.95
+seattle_latest_utc,2026-12-16T08:30Z
+seattle_level_ft,4.01
+seattle_tide_ft,4.01
+seattle_surge_ft,0.01
+seattle_surge24_ft,0.38
+seattle_surge24_vs_normal,NORMAL
+seattle_next_high_utc,2026-12-16T18:07Z
+seattle_next_high_ft,11.90
+seattle_next_low_utc,2026-12-16T10:52Z
+seattle_next_low_ft,1.99
 seattle_king_tide_utc,2027-01-25T15:15Z
 seattle_king_tide_ft,13.09
 seattle_next_daylight_minus_utc,2027-03-12T21:31Z
@@ -30,4 +30,4 @@ seattle_daylight_minus_tides,99
 seattle_trend_mm_per_yr,2.12
 seattle_trend_ci95,0.14
 seattle_trend_since,1899
-messages,3
+messages,2
