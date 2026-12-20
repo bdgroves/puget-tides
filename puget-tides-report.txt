@@ -1,5 +1,5 @@
 ====================================================================================================================================
-PUGET-TIDES V1.0                            TIDES OF PUGET SOUND   NEAH BAY TO TACOMA                    RUN 2026-12-20 05:15 UTC
+PUGET-TIDES V1.0                            TIDES OF PUGET SOUND   NEAH BAY TO TACOMA                    RUN 2026-12-20 12:33 UTC
 NOAA CO-OPS WATER LEVELS                    FEET ABOVE MEAN LOWER LOW WATER (MLLW)   TIMES PACIFIC
 ====================================================================================================================================
 
@@ -8,42 +8,42 @@ SECTION I    THE WATER NOW    MEASURED LEVEL, PREDICTED TIDE, AND THE DIFFERENCE
 STATION          LATEST              LEVEL    TIDE   SURGE  24-HR SURGE  VS NORMAL     PRESSURE  BAROMETER   NEXT HIGH                NEXT LOW
                                         FT      FT      FT           FT                     HPA         FT
 ------------------------------------------------------------------------------------------------------------------------------------
-Neah Bay         2026-12-19 21:06 PST    5.66    5.18    0.47         0.57  ABOVE            1015.9      -0.09   12-19 21:33   5.2 FT     12-20 01:51   3.7 FT     
-Port Angeles     2026-12-19 21:06 PST    3.41    3.01    0.40         0.59  ABOVE            1015.4      -0.07   12-20 10:05   8.3 FT     12-20 18:13  -0.6 FT     
-Friday Harbor    2026-12-19 21:06 PST    1.53    1.08    0.45         0.63  ABOVE            1014.9      -0.05   12-20 11:39   8.5 FT     12-20 19:56  -1.0 FT     
-Cherry Point     2026-12-19 21:06 PST    1.40    0.91    0.49         0.64  ABOVE            1014.1      -0.03   12-20 03:37   7.5 FT     12-20 06:53   6.9 FT     
-Port Townsend    2026-12-19 21:06 PST    2.86    2.12    0.73         0.78  ABOVE            1015.3      -0.07   12-20 02:49   6.9 FT     12-20 05:31   6.5 FT     
-Bremerton        2026-12-19 21:06 PST    2.83    2.09    0.74         0.78                   1015.7      -0.08   12-20 02:28   9.7 FT     12-20 07:07   7.6 FT     
-Seattle          2026-12-19 21:06 PST    2.96    2.25    0.71         0.82  ABOVE            1014.0      -0.02   12-20 02:27   9.3 FT     12-20 06:50   7.5 FT     
-Tacoma           2026-12-19 21:06 PST    2.89    2.29    0.60         0.78  ABOVE            1015.7      -0.08   12-20 02:29   9.7 FT     12-20 06:58   7.6 FT     
+Neah Bay         2026-12-20 04:24 PST    5.76    5.02    0.74         0.58  ABOVE            1014.7      -0.05   12-20 08:37   8.8 FT     12-20 16:18  -0.1 FT     
+Port Angeles     2026-12-20 04:24 PST    6.77    5.65    1.12         0.61  ABOVE            1014.1      -0.03   12-20 10:05   8.3 FT     12-20 18:13  -0.6 FT     
+Friday Harbor    2026-12-20 04:24 PST    7.47    6.50    0.97         0.63  ABOVE            1013.8      -0.02   12-20 11:39   8.5 FT     12-20 19:56  -1.0 FT     
+Cherry Point     2026-12-20 04:24 PST    8.38    7.42    0.96         0.64  ABOVE            1013.1       0.00   12-20 12:17   9.3 FT     12-20 06:53   6.9 FT     
+Port Townsend    2026-12-20 04:24 PST    7.92    6.65    1.26         0.79  ABOVE            1014.0      -0.02   12-20 11:28   9.2 FT     12-20 05:31   6.5 FT     
+Bremerton        2026-12-20 04:24 PST   10.06    8.93    1.12         0.79                   1014.4      -0.04   12-20 12:42  12.0 FT     12-20 07:07   7.6 FT     
+Seattle          2026-12-20 04:24 PST    9.94    8.65    1.28         0.82  ABOVE            1012.7       0.02   12-20 12:28  11.7 FT     12-20 06:50   7.5 FT     
+Tacoma           2026-12-20 04:24 PST   10.18    8.92    1.26         0.79  ABOVE            1014.3      -0.03   12-20 12:34  12.2 FT     12-20 06:58   7.6 FT     
 ------------------------------------------------------------------------------------------------------------------------------------
   SURGE IS WHAT THE WEATHER ADDS: WIND, AIR PRESSURE AND RIVER FLOW. BAROMETER IS THE PART LOW PRESSURE EXPLAINS, ABOUT A FOOT PER 30 HPA BELOW 1013.
   VS NORMAL: THE 24-HOUR SURGE AGAINST EVERY DAY WITHIN 15 DAYS OF THE DATE, 1991-2020. TIDE PREDICTED BY THIS PROGRAM FROM NOAA'S CONSTITUENTS.
 
 SECTION II   HIGHS AND LOWS, NEXT TWO DAYS
 
-  Neah Bay        H 12/19 21:33  5.2 L 12/20 01:51  3.7 H 12/20 08:37  8.8 L 12/20 16:18 -0.1 H 12/20 22:44  5.6 L 12/21 02:50  4.1
+  Neah Bay        H 12/20 08:37  8.8 L 12/20 16:18 -0.1 H 12/20 22:44  5.6 L 12/21 02:50  4.1 H 12/21 09:24  9.4 L 12/21 17:07 -1.1
   Port Angeles    H 12/20 10:05  8.3 L 12/20 18:13 -0.6 H 12/21 10:33  8.7 L 12/21 18:56 -1.7
   Friday Harbor   H 12/20 11:39  8.5 L 12/20 19:56 -1.0 H 12/21 04:54  7.6 L 12/21 07:15  7.4 H 12/21 12:06  8.6 L 12/21 20:36 -2.0
-  Cherry Point    H 12/20 03:37  7.5 L 12/20 06:53  6.9 H 12/20 12:17  9.3 L 12/20 20:21 -1.1 H 12/21 04:35  8.7 L 12/21 08:17  7.7
-  Port Townsend   H 12/20 02:49  6.9 L 12/20 05:31  6.5 H 12/20 11:28  9.2 L 12/20 19:04 -1.1 H 12/21 03:43  8.0 L 12/21 06:44  7.3
-  Bremerton       H 12/20 02:28  9.7 L 12/20 07:07  7.6 H 12/20 12:42 12.0 L 12/20 20:12 -0.8 H 12/21 03:33 10.8 L 12/21 08:17  8.3
-  Seattle         H 12/20 02:27  9.3 L 12/20 06:50  7.5 H 12/20 12:28 11.7 L 12/20 19:53 -1.0 H 12/21 03:33 10.5 L 12/21 08:03  8.3
-  Tacoma          H 12/20 02:29  9.7 L 12/20 06:58  7.6 H 12/20 12:34 12.2 L 12/20 19:55 -1.0 H 12/21 03:32 10.9 L 12/21 08:11  8.4
+  Cherry Point    L 12/20 06:53  6.9 H 12/20 12:17  9.3 L 12/20 20:21 -1.1 H 12/21 04:35  8.7 L 12/21 08:17  7.7 H 12/21 12:50  9.4
+  Port Townsend   L 12/20 05:31  6.5 H 12/20 11:28  9.2 L 12/20 19:04 -1.1 H 12/21 03:43  8.0 L 12/21 06:44  7.3 H 12/21 11:59  9.3
+  Bremerton       L 12/20 07:07  7.6 H 12/20 12:42 12.0 L 12/20 20:12 -0.8 H 12/21 03:33 10.8 L 12/21 08:17  8.3 H 12/21 13:24 12.1
+  Seattle         L 12/20 06:50  7.5 H 12/20 12:28 11.7 L 12/20 19:53 -1.0 H 12/21 03:33 10.5 L 12/21 08:03  8.3 H 12/21 13:08 11.8
+  Tacoma          L 12/20 06:58  7.6 H 12/20 12:34 12.2 L 12/20 19:55 -1.0 H 12/21 03:32 10.9 L 12/21 08:11  8.4 H 12/21 13:16 12.3
 
 SECTION III  FORTRAN AGAINST NOAA    THIS PROGRAM'S HIGHS AND LOWS AGAINST NOAA'S PUBLISHED PREDICTIONS, NEXT 8 DAYS
 
 STATION           MATCHED   LARGEST TIME DIFFERENCE   LARGEST HEIGHT DIFFERENCE   NOT IN NOAA
                                        MIN                          FT
 --------------------------------------------------------------------------------------------------------
-Neah Bay            32 OF 32                  0.5                       0.011             0
-Port Angeles        25 OF 25                  0.7                       0.009             0
-Friday Harbor       29 OF 29                  0.7                       0.006             0
+Neah Bay            33 OF 33                  0.5                       0.011             0
+Port Angeles        26 OF 26                  0.7                       0.009             0
+Friday Harbor       30 OF 30                  0.7                       0.006             0
 Cherry Point        33 OF 33                  0.6                       0.007             0
-Port Townsend       33 OF 33                  0.7                       0.009             0
+Port Townsend       32 OF 32                  0.7                       0.009             0
 Bremerton           33 OF 33                  0.5                       0.010             0
 Seattle             33 OF 33                  0.5                       0.005             0
-Tacoma              33 OF 33                  0.6                       0.007             0
+Tacoma              33 OF 33                  0.6                       0.005             0
   NOAA ROUNDS TO THE MINUTE AND THE THOUSANDTH OF A FOOT.
 
 SECTION IV   THE TIDE COMES IN    THE MAIN LUNAR TIDE (M2) FROM THE OCEAN TO THE END OF THE SOUND
